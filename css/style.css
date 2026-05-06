@@ -365,6 +365,10 @@ body {
         height: 120px;
     }
 
+    .full-width-photo {
+        object-position: left center;
+    }
+
     .map-embed-placeholder {
         min-height: 280px;
     }
