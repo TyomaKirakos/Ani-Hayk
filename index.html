@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ani & Haykaram - Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- ЗАМЕНИТЬ: Главное фото пары -->
+        <img src="img/hero.jpg" alt="Narek & Anahit" class="hero-image-top">
+        
+        <h1 class="hero-names">Ani & Haykaram</h1>
+        
+        <p class="hero-text">
+            Սիրով հրավիրում ենք Ձեզ`
+            մասնակցելու մեր կյանքի
+            ամենագեղեցիկ օրվան
+        </p>
+        
+        <div class="hero-date">18.08.2026</div>
+    </section>
+
+    <!-- Countdown / Dream Section -->
+    <section class="divider-section">
+        <div class="divider-text">Մեր երազանքին մնաց...</div>
+        <div class="divider-line"></div>
+        <img src="img/photo_2026-05-06_21-52-31.jpg" alt="Наша фотография" class="countdown-photo">
+        <div class="countdown" id="wedding-countdown" aria-label="Счётчик до свадьбы">
+            <div class="countdown-item">
+                <span class="countdown-value" id="countdown-days">0</span>
+                <span class="countdown-label">օր</span>
+            </div>
+            <div class="countdown-item">
+                <span class="countdown-value" id="countdown-hours">0</span>
+                <span class="countdown-label">ժամ</span>
+            </div>
+            <div class="countdown-item">
+                <span class="countdown-value" id="countdown-minutes">0</span>
+                <span class="countdown-label">րոպե</span>
+            </div>
+            <div class="countdown-item">
+                <span class="countdown-value" id="countdown-seconds">0</span>
+                <span class="countdown-label">վայրկյան</span>
+            </div>
+        </div>
+        <div class="divider-text countdown-finished" id="countdown-finished" hidden>
+            Մեր օրն արդեն եկել է
+        </div>
+    </section>
+
+    <!-- Program Section -->
+    <section class="program-section">
+        <h2 class="section-title">Օրվա ծրագիր</h2>
+        
+        <div class="timeline">
+            <!-- Item 1: Church -->
+            <div class="timeline-item fade-in">
+                <!-- ЗАМЕНИТЬ: Фото церкви -->
+                <img src="img/church.jpg" alt="Hovhannavank" class="timeline-image">
+                <div class="timeline-content">
+                    <h3>Պսակադրություն</h3>
+                    <div class="time">13։00</div>
+                    <div class="location">Սուրբ Զորավոր եկեղեցի</div>
+                </div>
+            </div>
+
+            <!-- Item 2: Restaurant -->
+            <div class="timeline-item fade-in">
+                <!-- ЗАМЕНИТЬ: Фото ресторана -->
+                <img src="img/liana-garden.jpg" alt="Lianna Garden" class="timeline-image">
+                <div class="timeline-content">
+                    <h3>Հարսանյաց խնջույք</h3>
+                    <div class="time">17:30</div>
+                    <div class="location">Lianna garden hall</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="full-width-photo-block">
+            <!-- ВСТАВИТЬ: Фото во всю ширину -->
+            <img src="img/photo_2026-05-06_21-52-31 (2).jpg" alt="Wedding photo" class="full-width-photo">
+        </div>
+
+        <div style="margin-top: 40px; font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; color: #8b7355;">
+            Ճանապարհը դեպի ռեստորան
+        </div>
+        <div class="map-wrapper">
+            <!-- ВСТАВИТЬ: Интерактивная Яндекс карта (iframe или script) -->
+            <div class="map-embed-placeholder" style="position:relative;overflow:hidden;"><a href="https://yandex.ru/maps/org/lianna_garden_kholl/75872747374/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:0px;">Лианна Гарден Холл</a><a href="https://yandex.ru/maps/105791/armavir/category/restaurant/184106394/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:14px;">Ресторан в Области Армавир</a><a href="https://yandex.ru/maps/105791/armavir/category/garden/223567981283/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:28px;">Сад в Области Армавир</a><iframe src="https://yandex.ru/map-widget/v1/?ll=44.391408%2C40.164666&mode=search&oid=75872747374&ol=biz&z=17.03" width="560" height="400" frameborder="1" allowfullscreen="true" style="position:relative;"></iframe></div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp-section">
+        <div class="rsvp-text">
+            Խնդրում ենք, Ձեր
+            մասնակցությունը հաստատել
+            մինչև հունիսի 15-ը
+            Անցեք այս հղումով և լրացրեք
+            հայտը
+            Ձեր մասնակցությունը մեր օրվա
+            ամենագեղեցիկ նվերը կլինի
+            Սիրով՝ Հայկարամ և Անի
+        </div>
+        
+        <div class="rsvp-deadline">Ձեր մասնակցությունը մեր օրվա ամենագեղեցիկ նվերը կլինի</div>
+        
+        <!-- ЗАМЕНИТЬ: Ссылка на форму RSVP -->
+        <a href="https://t.me/Inalag" class="rsvp-button">Անցեք այս հղումով և լրացրեք հայտը</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-quote">
+        <div class="quote-names">Ani & Haykaram</div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+
+</body>
+</html>
