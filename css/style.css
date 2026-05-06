@@ -282,14 +282,6 @@ body {
     margin: 0 auto 30px;
 }
 
-.rsvp-deadline {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.2rem;
-    font-style: italic;
-    color: #8b7355;
-    margin-bottom: 30px;
-}
-
 .rsvp-button {
     display: inline-block;
     padding: 15px 40px;
